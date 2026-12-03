@@ -9,10 +9,17 @@
 
 <h3 align="left">Werkzeuge & Plattformen:</h3>
 <p align="left">
-  <a href="https://azure.microsoft.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/></a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/></a>
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/></a>
+  <a href="https://azure.microsoft.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="38" height="38"/></a>
+  <a href="https://learn.microsoft.com/powershell/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/powershell/powershell-original.svg" alt="powershell" width="38" height="38"/></a>
+  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="38" height="38"/></a>
+  <a href="https://www.microsoft.com/windows/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/windows8/windows8-original.svg" alt="windows" width="38" height="38"/></a>
+  <a href="https://www.linux.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="38" height="38"/></a>
+  <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="docker" width="38" height="38"/></a>
 </p>
+
+- **Cloud, Identity & Endpoint:** Microsoft Azure, Microsoft 365, Entra ID, Intune, Conditional Access, PIM, RBAC
+- **Automation & Monitoring:** Azure Bicep, PowerShell, KQL, Git, Windows Server / AD DS
+- **Security & Compliance:** Defender XDR, Purview, Fortinet / VPN, Nessus, SIEM/EDR · ISO 27001, NIS-2, DSGVO & GoBD
 
 ---
 *Hinweis: Alle Inhalte und Projekte auf diesem Profil dienen ausschließlich Informations- und Demonstrationszwecken und stellen keine Rechtsberatung dar.*
