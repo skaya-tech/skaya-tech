@@ -2,9 +2,6 @@
   <img src="banner.jpg" alt="S. Kaya Banner" width="100%" />
 </p>
 
-<h1 align="center">Hallo 👋, ich bin S. Kaya</h1>
-<h3 align="center">IT-Security, IAM & Cloud Specialist | ISMS (ISO 27001), NIS-2 & M365 Security (Ingenieur, B.Sc.)</h3>
-
 <p align="center">
   <img src="https://img.shields.io/badge/Microsoft%20365-MS--102-D83B01?style=flat-square" alt="MS-102" />
   
@@ -24,11 +21,10 @@
 ---
 
 ### Profil & Fokus
-Interdisziplinärer **IT-Security & IAM Specialist** mit praktischer Erfahrung in **Cloud & Identity Security (Microsoft 365 / Entra ID)** sowie **operativem SOC- & Schwachstellenmanagement**. Durch meinen Hintergrund im **Industrieingenieurwesen** (Risikoanalyse kritischer Systeme) und **IT-Recht** übersetze ich regulatorische Anforderungen (ISO 27001, NIS-2, DSGVO, EU AI Act) wirtschaftlich und praxisnah in technische Sicherheitskontrollen.
+**Ingenieur (B.Sc.)** mit Schwerpunkt **IT-Security, IAM & Cloud Governance**. Ich verbinde technische Sicherheitsarchitekturen (**Microsoft 365, Entra ID, Azure**) und operative **SOC-/Netzwerksicherheit** mit regulatorischer Compliance (**ISO 27001, NIS-2, DSGVO, EU AI Act**).
 
 - 🔭 **Aktuelles Praxisprojekt:** **[SKAYA-IT GmbH – Hybrid Cloud & Modern Workplace](https://github.com/skaya-tech/skaya-it-hybrid-cloud-architecture)** – Fiktives Modellunternehmen (85 Mitarbeitende, Düsseldorf & Köln) mit RBAC / Least Privilege, Conditional Access, Microsoft Intune & Purview sowie Orientierung an ISO 27001 und NIS-2
 - 🛡️ **Schwerpunkte:** Identity & Access Management (IAM), Zero Trust, ISMS & GRC (ISO 27001 / NIS-2 / BCM) sowie Security Operations (SIEM / EDR / Vulnerability Management)
-- 👨‍💻 **Weitere Repositories:** [github.com/skaya-tech](https://github.com/skaya-tech)
 - 📚 **Aktuelle Weiterbildung:** Praxisprogramm *IT, Cloud Security & AI Governance* (Kiron Learning)
 - 📍 **Standort:** Raum Düsseldorf / Essen, NRW
 
@@ -48,7 +44,7 @@ Interdisziplinärer **IT-Security & IAM Specialist** mit praktischer Erfahrung i
 </p>
 
 - **Cloud, Identity & Endpoint (M365 / Azure):** Microsoft Entra ID, RBAC, Least Privilege, Conditional Access, MFA, External Identities, Password Protection, Microsoft Intune, Microsoft Purview (SC-401), Zero Trust
-- **ISMS, GRC & Compliance:** ISO/IEC 27001, NIS-2-Gap-Analysen, DSGVO, BSI IT-Grundschutz (Vorbereitung), EU AI Act, Security Awareness
+- **ISMS, GRC & Compliance:** ISO/IEC 27001, NIS-2-Gap-Analysen, DSGVO, BSI IT-Grundschutz, EU AI Act, Security Awareness
 - **Security Operations & Infrastruktur:** SIEM (Splunk, QRadar), EDR (CrowdStrike, SentinelOne), Alert-Triage, Incident Handling, Schwachstellenmanagement (Nessus, CVSS), Fortinet-Firewalls, VPN, System-Hardening, Windows & Synology
 
 ---
