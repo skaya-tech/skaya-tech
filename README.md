@@ -4,10 +4,11 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Microsoft%20365-MS--102-D83B01?style=flat-square" alt="MS-102" />
-  
+<img src="https://img.shields.io/badge/Identity%20Admin-SC--300-0078D4?style=flat-square" alt="SC-300" />  
   <img src="https://img.shields.io/badge/Information%20Security-SC--401-0078D4?style=flat-square" alt="SC-401" />
   <img src="https://img.shields.io/badge/Azure%20Security-AZ--500-0078D4?style=flat-square" alt="AZ-500" />
   <img src="https://img.shields.io/badge/Azure%20Admin-AZ--104-0078D4?style=flat-square" alt="AZ-104" />
+  <img src="https://img.shields.io/badge/Endpoint%20Admin-MD--102-D83B01?style=flat-square" alt="MD-102" />
 </p>
 
 <p align="center">
