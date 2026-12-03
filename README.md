@@ -1,37 +1,20 @@
-# S. Kaya – IT-Security, Cloud & IAM
+<h1 align="center">Hallo 👋, ich bin S. Kaya</h1>
+<h3 align="center">IT-Security, Microsoft 365 & IAM Specialist (Industrieingenieur, B.Sc.)</h3>
 
-Ich arbeite im Raum Düsseldorf / Essen an der Schnittstelle von **IT-Sicherheit, Microsoft 365 (IAM) und Azure-Infrastruktur**. Durch meine Praxis im IT-Betrieb und im SOC-Umfeld sowie meinen Hintergrund in Risikoanalyse (Industrieingenieurwesen) und IT-Recht verbinde ich technische Lösungen direkt mit Anforderungen wie **ISO 27001, NIS-2, DSGVO und GoBD**.
+- 🔭 Aktuelles Projekt: **[SKAYA-IT GmbH (Modellunternehmen)](https://github.com/skaya-tech/skaya-it-hybrid-cloud-architecture)** – Hybrid Cloud & Modern Workplace (85 Mitarbeitende, Düsseldorf & Köln)
+- 🌱 Aktueller Schwerpunkt: **AZ-104, MD-102 & MS-102** im Programm *Kiron „Skill IT Up“*
+- 👨‍💻 Weitere Repositories: [github.com/skaya-tech](https://github.com/skaya-tech)
+- 💬 Themen: **Entra ID, IAM, Conditional Access, PIM, Azure, Intune sowie technische Umsetzung von ISO 27001, NIS-2 & DSGVO**
+- 📍 Raum Düsseldorf / Essen (42579 Heiligenhaus), NRW
 
-Auf diesem Profil dokumentiere ich meine Praxisprojekte, Skripte und Konzepte – reproduzierbar, sauber strukturiert und ohne manuelles Klicken.
-
----
-
-### Schwerpunkte
-
-* **Cloud & IAM:** Microsoft Azure, Microsoft Entra ID, Conditional Access, PIM, RBAC (*Least Privilege*), Intune (MDM/MAM) sowie Automatisierung mit **Azure Bicep** und **PowerShell**
-* **IT-Security & Betrieb:** Zero-Trust-Umsetzung, Microsoft Defender XDR, Netzwerksicherheit (NSG, Firewall, VPN), Monitoring mit **KQL**, Log-Analyse und Schwachstellenmanagement
-* **Governance & Compliance (GRC):** Technische Umsetzung von **ISO/IEC 27001**, **NIS-2**, **DSGVO** und **GoBD** (Azure Policy, Microsoft Purview, WORM-Speicher, Backup/BCM und Runbooks)
-
----
-
-### Aktuelles Hauptprojekt
-
-* **[SKAYA-IT GmbH – Hybrid Cloud & Modern Workplace](https://github.com/skaya-tech/skaya-it-hybrid-cloud-architecture)**  
-  Durchgängige Referenzarchitektur für ein fiktives Modellunternehmen (85 Mitarbeitende, Standorte Düsseldorf & Köln). Das Projekt verbindet **AZ-104 (Azure)**, **MS-102 (Microsoft 365 & Hybrid Identity)** und **MD-102 (Intune & Autopilot)** in einer gemeinsamen Umgebung mit Bicep-Vorlagen, Graph-PowerShell-Skripten, Custom RBAC, KQL-Alerts und deutschen Betriebs-Runbooks.
+<h3 align="left">Werkzeuge & Plattformen:</h3>
+<p align="left">
+  <a href="https://azure.microsoft.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/></a>
+  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/></a>
+  <a href="https://www.linux.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/></a>
+</p>
 
 ---
-
-### Zertifizierungen
-
-| Bereich | Zertifikate |
-| :--- | :--- |
-| **Microsoft Cloud & Identity** | `MS-102` (M365 Administrator Expert) · `AZ-104` (Azure Administrator) · `AZ-500` (Azure Security Engineer) · `SC-300` (Identity & Access) · `SC-401` (Information Security) |
-| **IT-Security & Standards** | `ISO/IEC 27001:2022 Foundation` · `CompTIA Security+` |
-
----
-
-### Community & Standort
-
-* **Standort:** Raum Düsseldorf / Essen, Nordrhein-Westfalen
-
 *Hinweis: Alle Inhalte und Projekte auf diesem Profil dienen ausschließlich Informations- und Demonstrationszwecken und stellen keine Rechtsberatung dar.*
+```
+
