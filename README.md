@@ -5,7 +5,7 @@
 - 🌱 Aktueller Schwerpunkt: **AZ-104, MD-102 & MS-102** im Programm *Kiron „Skill IT Up“*
 - 👨‍💻 Weitere Repositories: [github.com/skaya-tech](https://github.com/skaya-tech)
 - 💬 Themen: **Entra ID, IAM, Conditional Access, PIM, Azure, Intune sowie technische Umsetzung von ISO 27001, NIS-2 & DSGVO**
-- 📍 Raum Düsseldorf / Essen (42579 Heiligenhaus), NRW
+- 📍 Raum Düsseldorf / Essen, NRW
 
 <h3 align="left">Werkzeuge & Plattformen:</h3>
 <p align="left">
