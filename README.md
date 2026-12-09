@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://skaya-tech.github.io/"><img src="https://img.shields.io/badge/Portfolio-skaya--tech.github.io-2563EB?style=flat-square" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/s-kaya"><img src="https://img.shields.io/badge/LinkedIn-s--kaya-0A66C2?style=flat-square" alt="LinkedIn" /></a>
+  <a href="https://www.xing.com/profile/S_Kaya"><img src="https://img.shields.io/badge/Xing-S__Kaya-006567?style=flat-square" alt="Xing" /></a>
 </p>
 
 <p align="center">
